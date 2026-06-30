@@ -3,9 +3,21 @@ import java.util.Scanner;
 
 class hot{
 
+    public static void user(){
+        Scanner sc = new Scanner(System.in);
+        String str;
+
+        System.out.println("Who are you?");
+        str = sc.nextLine();
+        System.out.println("Hello, " + str + "!");
+
+    }
+
     public static void main(String args[]){
         Random rand = new Random();
         int cnt = 0;
+
+        user();
 
         System.out.println("Tossing a coin...");
 
@@ -21,5 +33,7 @@ class hot{
         }
 
         System.out.println("Heads: " + cnt + ", Tails: " + (3-cnt));
+        if (cnt>1) System.out.println("You won!");
+        else System.out.println("You lose");
     }
 }
