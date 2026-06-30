@@ -3,10 +3,22 @@ import java.util.Scanner;
 
 class hot{
 
+    public static void user(){
+        Scanner sc = new Scanner(System.in);
+        String str;
+
+        System.out.println("Who are you?");
+        str = sc.nextLine();
+        System.out.println("Hello, " + str + "!");
+
+    }
+
     public static void main(String args[]){
         Random rand = new Random();
         int cnt = 0;
 
+        user();
+        
         System.out.println("Tossing a coin...");
 
         for(int i=0 ; i<3 ; i++){
