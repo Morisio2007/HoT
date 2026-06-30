@@ -18,7 +18,11 @@ class hot{
         int cnt = 0;
 
         user();
+<<<<<<< HEAD
 
+=======
+        
+>>>>>>> user_name
         System.out.println("Tossing a coin...");
 
         for(int i=0 ; i<3 ; i++){
